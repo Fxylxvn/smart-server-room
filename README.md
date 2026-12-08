@@ -53,10 +53,9 @@ Panel internetowy umożliwiający monitorowanie aktualnych parametrów, analizow
 | --------------- | ----------------------------------------------------- |
 | ESP32           | Odczyt danych z czujników i komunikacja bezprzewodowa |
 | Raspberry Pi    | Centralna jednostka zarządzająca                      |
-| DHT22           | Pomiar temperatury i wilgotności w prototypie         |
+| DHT11           | Pomiar temperatury i wilgotności w prototypie         |
 | Wentylatory PWM | Demonstracja regulacji intensywności chłodzenia       |
 | Diody LED       | Sygnalizacja stanu urządzenia                         |
-| Buzzer          | Sygnalizacja alarmowa                                 |
 
 ## 6. Planowane technologie i narzędzia
 
@@ -100,9 +99,3 @@ Wartości progowe będą konfigurowalne. Docelowe parametry zostaną ustalone na
 - [ ] Uruchomienie systemu na fizycznych urządzeniach.
 - [ ] Testy i weryfikacja poprawności działania.
 - [ ] Ocena możliwości wdrożenia w uczelnianej serwerowni.
-
-## 9. Aktualny status projektu
-
-Projekt znajduje się na etapie opracowywania założeń oraz planowania architektury systemu.
-
-Dobór komponentów, technologii i szczegóły implementacji mogą ulec zmianie w trakcie realizacji projektu. Ewentualna integracja z rzeczywistym systemem chłodzenia będzie wymagała uzgodnienia z administratorem serwerowni.
